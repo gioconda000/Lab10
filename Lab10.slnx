@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="Lab10.vcxproj" />
+  <Project Path="Lab10_Practice.vcxproj" />
+  <Project Path="Lab10_Timer.vcxproj" />
+</Solution>
